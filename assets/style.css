@@ -95,6 +95,9 @@ main {
 
 .emails a { color: #2f6bff; }
 
+.cameo { font-size: 13px; margin: 28px 0 0; }
+.cameo a { color: #2f6bff; font-weight: 700; }
+
 .divider {
   margin: 60px 0 30px;
   font-size: 15px;
